@@ -3,7 +3,7 @@
 
 package:
   name: r-boom
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ef11b703d9315f4e162b81bf227d4513f36be2a9dae30646bcb299506dd2e3c5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
